@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Chess Move: report</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Every Chess Move</h1>
+  <p>Spark reads every game and every move of one monthly Lichess games file and counts what happens in them.
+     All numbers on this page come from <a href="report.json">report.json</a>, written by <code>python -m chessmoves.stats</code>.</p>
+  <p id="label" class="warn" hidden></p>
+</header>
+<main>
+  <section><h2>The file</h2><div id="totals" class="cards"></div></section>
+  <section><h2>Where the pieces go</h2><p class="note">Squares that moves end on, over all moves. Castling counts as the king's move.</p><div id="board"></div><div id="pieces"></div></section>
+  <section><h2>Does the rating gap predict the result?</h2><p class="note">White's real score (bars) against the score the Elo formula expects (line), by rating gap.</p><div id="elo"></div></section>
+  <section><h2>Openings and first moves</h2><div id="openings"></div><div id="first"></div></section>
+  <section><h2>How games are played and end</h2><div id="speeds"></div><div id="length"></div><div id="endings"></div></section>
+  <section><h2>The 20 most played moves</h2><div id="topmoves"></div></section>
+  <section><h2>Games by hour (UTC)</h2><div id="hours"></div></section>
+</main>
+<footer id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>
