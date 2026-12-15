@@ -3,3 +3,4 @@ __pycache__/
 work/
 data/
 spark-warehouse/
+.venv/
