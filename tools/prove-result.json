@@ -1,0 +1,25 @@
+{
+ "games": 20000,
+ "moves": 1396888,
+ "made_games": 20000,
+ "made_moves": 1396888,
+ "games_with_clock_comments": 10034,
+ "file_mb": 31.0,
+ "counts_equal_to_python_chess": {
+  "results": true,
+  "terminations": true,
+  "speeds_all": true,
+  "openings_all": true,
+  "first_moves_all": true,
+  "castles": true,
+  "mates_by_piece": true,
+  "squares": true
+ },
+ "spark_seconds": 12.3,
+ "games_per_second": 1626,
+ "moves_per_second": 113568,
+ "sample_seconds": 234.4,
+ "spark": "3.5.4",
+ "python": "3.12.3",
+ "cores": 4
+}

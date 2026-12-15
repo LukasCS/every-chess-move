@@ -1,0 +1,512 @@
+{
+ "source": "made-up sample (chessmoves/sample.py, seed 25)",
+ "spark": "3.5.4",
+ "totals": {
+  "games": 20000,
+  "moves": 1396888,
+  "players": 39196,
+  "games_without_moves": 0,
+  "first_game": "2026-11-01 01:01:00",
+  "last_game": "2026-11-30 23:57:44"
+ },
+ "speeds": [
+  {
+   "speed": "Blitz",
+   "games": 8099,
+   "white_score": 0.504691937276207,
+   "avg_plies": 69.97258920854426
+  },
+  {
+   "speed": "Rapid",
+   "games": 5950,
+   "white_score": 0.5081512605042017,
+   "avg_plies": 69.36151260504202
+  },
+  {
+   "speed": "Bullet",
+   "games": 3989,
+   "white_score": 0.5058912008022061,
+   "avg_plies": 70.15442466783655
+  },
+  {
+   "speed": "Classical",
+   "games": 1962,
+   "white_score": 0.5160550458715596,
+   "avg_plies": 70.1493374108053
+  }
+ ],
+ "results": {
+  "1/2-1/2": 1375,
+  "0-1": 9171,
+  "1-0": 9454
+ },
+ "terminations": {
+  "Abandoned": 35,
+  "Normal": 17421,
+  "Time forfeit": 2544
+ },
+ "elo_gap": [
+  {
+   "gap_bucket": -400,
+   "games": 4119,
+   "white_score": 0.1919155134741442,
+   "expected": 0.04883824872065925
+  },
+  {
+   "gap_bucket": -300,
+   "games": 1456,
+   "white_score": 0.26304945054945056,
+   "expected": 0.1545239984729629
+  },
+  {
+   "gap_bucket": -200,
+   "games": 1731,
+   "white_score": 0.32900057770075103,
+   "expected": 0.24319496235035173
+  },
+  {
+   "gap_bucket": -100,
+   "games": 1796,
+   "white_score": 0.4214922048997773,
+   "expected": 0.36251161473275667
+  },
+  {
+   "gap_bucket": 0,
+   "games": 1866,
+   "white_score": 0.5040192926045016,
+   "expected": 0.49969185385812354
+  },
+  {
+   "gap_bucket": 100,
+   "games": 1799,
+   "white_score": 0.613118399110617,
+   "expected": 0.6374401353727015
+  },
+  {
+   "gap_bucket": 200,
+   "games": 1661,
+   "white_score": 0.6803130644190247,
+   "expected": 0.7562476906072618
+  },
+  {
+   "gap_bucket": 300,
+   "games": 1468,
+   "white_score": 0.7540871934604905,
+   "expected": 0.8453989618472446
+  },
+  {
+   "gap_bucket": 400,
+   "games": 4104,
+   "white_score": 0.8189571150097466,
+   "expected": 0.9511694197311759
+  }
+ ],
+ "openings": [
+  {
+   "family": "Sicilian Defense",
+   "games": 2152,
+   "white_score": 0.5078996282527881
+  },
+  {
+   "family": "Ruy Lopez",
+   "games": 1472,
+   "white_score": 0.49422554347826086
+  },
+  {
+   "family": "Italian Game",
+   "games": 1433,
+   "white_score": 0.5219818562456385
+  },
+  {
+   "family": "French Defense",
+   "games": 1394,
+   "white_score": 0.5
+  },
+  {
+   "family": "King's Indian Defense",
+   "games": 757,
+   "white_score": 0.5250990752972259
+  },
+  {
+   "family": "Indian Defense",
+   "games": 756,
+   "white_score": 0.5238095238095238
+  },
+  {
+   "family": "English Opening",
+   "games": 744,
+   "white_score": 0.5147849462365591
+  },
+  {
+   "family": "Scandinavian Defense",
+   "games": 734,
+   "white_score": 0.5074931880108992
+  },
+  {
+   "family": "Horwitz Defense",
+   "games": 733,
+   "white_score": 0.495225102319236
+  },
+  {
+   "family": "Caro-Kann Defense",
+   "games": 724,
+   "white_score": 0.4910220994475138
+  },
+  {
+   "family": "Dutch Defense",
+   "games": 723,
+   "white_score": 0.5034578146611342
+  },
+  {
+   "family": "Petrov's Defense",
+   "games": 719,
+   "white_score": 0.5048678720445062
+  },
+  {
+   "family": "Queen's Gambit",
+   "games": 718,
+   "white_score": 0.47075208913649025
+  },
+  {
+   "family": "Queen's Gambit Declined",
+   "games": 718,
+   "white_score": 0.49651810584958217
+  },
+  {
+   "family": "Slav Defense",
+   "games": 711,
+   "white_score": 0.5710267229254571
+  }
+ ],
+ "first_moves": [
+  {
+   "move": "e4",
+   "games": 11393,
+   "white_score": 0.5064952163609234
+  },
+  {
+   "move": "d4",
+   "games": 6488,
+   "white_score": 0.5090937114673243
+  },
+  {
+   "move": "c4",
+   "games": 744,
+   "white_score": 0.5147849462365591
+  },
+  {
+   "move": "e3",
+   "games": 690,
+   "white_score": 0.5028985507246376
+  },
+  {
+   "move": "Nf3",
+   "games": 685,
+   "white_score": 0.49343065693430654
+  }
+ ],
+ "length_histogram": [
+  {
+   "plies_from": 0,
+   "games": 120
+  },
+  {
+   "plies_from": 10,
+   "games": 1316
+  },
+  {
+   "plies_from": 20,
+   "games": 2308
+  },
+  {
+   "plies_from": 30,
+   "games": 2068
+  },
+  {
+   "plies_from": 40,
+   "games": 1836
+  },
+  {
+   "plies_from": 50,
+   "games": 1668
+  },
+  {
+   "plies_from": 60,
+   "games": 1537
+  },
+  {
+   "plies_from": 70,
+   "games": 1340
+  },
+  {
+   "plies_from": 80,
+   "games": 1287
+  },
+  {
+   "plies_from": 90,
+   "games": 1219
+  },
+  {
+   "plies_from": 100,
+   "games": 1226
+  },
+  {
+   "plies_from": 110,
+   "games": 1160
+  },
+  {
+   "plies_from": 120,
+   "games": 1030
+  },
+  {
+   "plies_from": 130,
+   "games": 974
+  },
+  {
+   "plies_from": 140,
+   "games": 831
+  },
+  {
+   "plies_from": 150,
+   "games": 80
+  }
+ ],
+ "mates_by_piece": {
+  "queen": 2617,
+  "rook": 1089,
+  "pawn": 183,
+  "knight": 258,
+  "bishop": 378,
+  "king": 10
+ },
+ "castles": {
+  "white O-O-O": 202,
+  "black O-O": 364,
+  "white O-O": 606,
+  "black O-O-O": 195
+ },
+ "squares": {
+  "e4": 38069,
+  "e6": 26373,
+  "e7": 28374,
+  "b8": 13865,
+  "d2": 33602,
+  "d5": 32691,
+  "a3": 25674,
+  "c3": 29887,
+  "e8": 16052,
+  "g4": 27477,
+  "c6": 33106,
+  "c2": 15490,
+  "f4": 25350,
+  "d1": 18479,
+  "a6": 27446,
+  "h8": 8910,
+  "g3": 19580,
+  "g6": 21300,
+  "g1": 15836,
+  "c8": 14650,
+  "g8": 15604,
+  "h6": 26996,
+  "a4": 21143,
+  "d4": 36126,
+  "d8": 18409,
+  "c7": 16175,
+  "h7": 13439,
+  "h1": 9099,
+  "f2": 20965,
+  "f1": 18525,
+  "d6": 25061,
+  "f8": 17753,
+  "b3": 18393,
+  "a8": 7760,
+  "b2": 13747,
+  "f6": 33673,
+  "a2": 12246,
+  "b6": 17990,
+  "a5": 20898,
+  "e1": 16340,
+  "h2": 13746,
+  "g2": 15936,
+  "h5": 22155,
+  "e3": 21999,
+  "f5": 25033,
+  "e5": 35252,
+  "d7": 33590,
+  "a7": 12127,
+  "c5": 27220,
+  "b1": 13212,
+  "e2": 28915,
+  "f7": 22417,
+  "b7": 14330,
+  "b4": 26716,
+  "b5": 29216,
+  "c1": 14994,
+  "c4": 31190,
+  "h3": 24960,
+  "g5": 28524,
+  "f3": 34377,
+  "h4": 21388,
+  "d3": 22945,
+  "a1": 7781,
+  "g7": 16312
+ },
+ "pieces_moved": {
+  "queen": 115907,
+  "rook": 210526,
+  "pawn": 337161,
+  "knight": 199818,
+  "bishop": 192716,
+  "king": 340760
+ },
+ "top_moves": [
+  {
+   "san": "e4",
+   "count": 15589
+  },
+  {
+   "san": "d4",
+   "count": 13472
+  },
+  {
+   "san": "e5",
+   "count": 12719
+  },
+  {
+   "san": "Ke2",
+   "count": 11964
+  },
+  {
+   "san": "d5",
+   "count": 11330
+  },
+  {
+   "san": "Nf3",
+   "count": 11215
+  },
+  {
+   "san": "Ke7",
+   "count": 11160
+  },
+  {
+   "san": "c4",
+   "count": 11029
+  },
+  {
+   "san": "Nf6",
+   "count": 10833
+  },
+  {
+   "san": "Kd2",
+   "count": 10060
+  },
+  {
+   "san": "Kd7",
+   "count": 9627
+  },
+  {
+   "san": "c5",
+   "count": 9467
+  },
+  {
+   "san": "Nc6",
+   "count": 9211
+  },
+  {
+   "san": "Kd1",
+   "count": 8897
+  },
+  {
+   "san": "Kd8",
+   "count": 8844
+  },
+  {
+   "san": "a5",
+   "count": 8754
+  },
+  {
+   "san": "a4",
+   "count": 8698
+  },
+  {
+   "san": "Kf7",
+   "count": 8559
+  },
+  {
+   "san": "h5",
+   "count": 8531
+  },
+  {
+   "san": "h4",
+   "count": 8388
+  }
+ ],
+ "capture_share": 0.258628465560589,
+ "by_hour": {
+  "18": 1583,
+  "14": 1245,
+  "13": 1191,
+  "12": 1063,
+  "6": 554,
+  "17": 1530,
+  "9": 815,
+  "16": 1481,
+  "23": 183,
+  "5": 485,
+  "10": 877,
+  "11": 1051,
+  "7": 636,
+  "3": 299,
+  "1": 122,
+  "19": 1550,
+  "15": 1346,
+  "20": 1206,
+  "4": 393,
+  "22": 486,
+  "2": 200,
+  "8": 800,
+  "21": 856,
+  "0": 48
+ },
+ "first_moves_all": {
+  "e4": 11393,
+  "Nf3": 685,
+  "d4": 6488,
+  "e3": 690,
+  "c4": 744
+ },
+ "openings_all": {
+  "Queen's Gambit Accepted": 673,
+  "Sicilian Defense": 2152,
+  "Queen's Pawn Game": 699,
+  "Queen's Gambit Declined": 718,
+  "Scotch Game": 696,
+  "Owen Defense": 688,
+  "Pirc Defense": 690,
+  "Italian Game": 1433,
+  "Scandinavian Defense": 734,
+  "Queen's Gambit": 718,
+  "English Opening": 744,
+  "French Defense": 1394,
+  "King's Indian Defense": 757,
+  "Caro-Kann Defense": 724,
+  "Horwitz Defense": 733,
+  "Zukertort Opening": 685,
+  "Indian Defense": 756,
+  "Dutch Defense": 723,
+  "Van't Kruijs Opening": 690,
+  "Slav Defense": 711,
+  "Ruy Lopez": 1472,
+  "King's Pawn Game": 691,
+  "Petrov's Defense": 719
+ },
+ "speeds_all": {
+  "Blitz": 8099,
+  "Classical": 1962,
+  "Rapid": 5950,
+  "Bullet": 3989
+ },
+ "seconds": 12.3,
+ "bytes": 30989147,
+ "label": "Made-up sample data: 20,000 games with invented players and random legal moves after a short opening line. These numbers test the code; they say nothing about how people play."
+}
