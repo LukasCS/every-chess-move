@@ -1,512 +1,860 @@
 {
- "source": "made-up sample (chessmoves/sample.py, seed 25)",
+ "source": "lichess_db_standard_rated_2013-01.pgn",
  "spark": "3.5.4",
  "totals": {
-  "games": 20000,
-  "moves": 1396888,
-  "players": 39196,
+  "games": 121332,
+  "moves": 8155187,
+  "players": 4922,
   "games_without_moves": 0,
-  "first_game": "2026-11-01 01:01:00",
-  "last_game": "2026-11-30 23:57:44"
+  "first_game": "2012-12-31 23:01:03",
+  "last_game": "2013-01-31 22:59:41"
  },
  "speeds": [
   {
    "speed": "Blitz",
-   "games": 8099,
-   "white_score": 0.504691937276207,
-   "avg_plies": 69.97258920854426
+   "games": 46284,
+   "white_score": 0.5357142857142857,
+   "avg_plies": 68.47733558033013
   },
   {
    "speed": "Rapid",
-   "games": 5950,
-   "white_score": 0.5081512605042017,
-   "avg_plies": 69.36151260504202
+   "games": 39080,
+   "white_score": 0.5205220061412488,
+   "avg_plies": 67.2436284544524
   },
   {
    "speed": "Bullet",
-   "games": 3989,
-   "white_score": 0.5058912008022061,
-   "avg_plies": 70.15442466783655
+   "games": 32986,
+   "white_score": 0.5282695689080216,
+   "avg_plies": 66.07333414175712
   },
   {
    "speed": "Classical",
-   "games": 1962,
-   "white_score": 0.5160550458715596,
-   "avg_plies": 70.1493374108053
+   "games": 2716,
+   "white_score": 0.5209867452135494,
+   "avg_plies": 59.85751104565538
+  },
+  {
+   "speed": "Correspondence",
+   "games": 266,
+   "white_score": 0.5357142857142857,
+   "avg_plies": 59.52255639097744
   }
  ],
  "results": {
-  "1/2-1/2": 1375,
-  "0-1": 9171,
-  "1-0": 9454
+  "1/2-1/2": 3982,
+  "0-1": 55221,
+  "1-0": 62129
  },
  "terminations": {
-  "Abandoned": 35,
-  "Normal": 17421,
-  "Time forfeit": 2544
+  "Normal": 83449,
+  "Time forfeit": 37883
  },
  "elo_gap": [
   {
    "gap_bucket": -400,
-   "games": 4119,
-   "white_score": 0.1919155134741442,
-   "expected": 0.04883824872065925
+   "games": 4686,
+   "white_score": 0.13177550149381134,
+   "expected": 0.0747113674324132
   },
   {
    "gap_bucket": -300,
-   "games": 1456,
-   "white_score": 0.26304945054945056,
-   "expected": 0.1545239984729629
+   "games": 6047,
+   "white_score": 0.21208863899454275,
+   "expected": 0.157892567230804
   },
   {
    "gap_bucket": -200,
-   "games": 1731,
-   "white_score": 0.32900057770075103,
-   "expected": 0.24319496235035173
+   "games": 12286,
+   "white_score": 0.3180042324597102,
+   "expected": 0.24784228319124185
   },
   {
    "gap_bucket": -100,
-   "games": 1796,
-   "white_score": 0.4214922048997773,
-   "expected": 0.36251161473275667
+   "games": 21693,
+   "white_score": 0.4115843820587286,
+   "expected": 0.36569677857038535
   },
   {
    "gap_bucket": 0,
-   "games": 1866,
-   "white_score": 0.5040192926045016,
-   "expected": 0.49969185385812354
+   "games": 27143,
+   "white_score": 0.5230077736432966,
+   "expected": 0.4997324145993911
   },
   {
    "gap_bucket": 100,
-   "games": 1799,
-   "white_score": 0.613118399110617,
-   "expected": 0.6374401353727015
+   "games": 22648,
+   "white_score": 0.6306958671847404,
+   "expected": 0.6342768324034878
   },
   {
    "gap_bucket": 200,
-   "games": 1661,
-   "white_score": 0.6803130644190247,
-   "expected": 0.7562476906072618
+   "games": 13688,
+   "white_score": 0.7242475160724723,
+   "expected": 0.7523192529845105
   },
   {
    "gap_bucket": 300,
-   "games": 1468,
-   "white_score": 0.7540871934604905,
-   "expected": 0.8453989618472446
+   "games": 7101,
+   "white_score": 0.7969300098577665,
+   "expected": 0.8428220704740639
   },
   {
    "gap_bucket": 400,
-   "games": 4104,
-   "white_score": 0.8189571150097466,
-   "expected": 0.9511694197311759
+   "games": 5822,
+   "white_score": 0.8938509103400893,
+   "expected": 0.9268650839170379
   }
  ],
  "openings": [
   {
    "family": "Sicilian Defense",
-   "games": 2152,
-   "white_score": 0.5078996282527881
-  },
-  {
-   "family": "Ruy Lopez",
-   "games": 1472,
-   "white_score": 0.49422554347826086
-  },
-  {
-   "family": "Italian Game",
-   "games": 1433,
-   "white_score": 0.5219818562456385
+   "games": 11685,
+   "white_score": 0.46983311938382544
   },
   {
    "family": "French Defense",
-   "games": 1394,
-   "white_score": 0.5
+   "games": 7508,
+   "white_score": 0.5026638252530634
   },
   {
-   "family": "King's Indian Defense",
-   "games": 757,
-   "white_score": 0.5250990752972259
+   "family": "Queen's Pawn Game",
+   "games": 6489,
+   "white_score": 0.5473878871937125
   },
   {
-   "family": "Indian Defense",
-   "games": 756,
-   "white_score": 0.5238095238095238
-  },
-  {
-   "family": "English Opening",
-   "games": 744,
-   "white_score": 0.5147849462365591
+   "family": "King's Pawn Game",
+   "games": 5274,
+   "white_score": 0.5144103147516117
   },
   {
    "family": "Scandinavian Defense",
-   "games": 734,
-   "white_score": 0.5074931880108992
+   "games": 5207,
+   "white_score": 0.562992125984252
   },
   {
-   "family": "Horwitz Defense",
-   "games": 733,
-   "white_score": 0.495225102319236
+   "family": "Van't Kruijs Opening",
+   "games": 3995,
+   "white_score": 0.4438047559449312
+  },
+  {
+   "family": "English Opening",
+   "games": 3942,
+   "white_score": 0.5366565195332319
+  },
+  {
+   "family": "Italian Game",
+   "games": 3923,
+   "white_score": 0.5420596482283966
+  },
+  {
+   "family": "Ruy Lopez",
+   "games": 3458,
+   "white_score": 0.529786003470214
   },
   {
    "family": "Caro-Kann Defense",
-   "games": 724,
-   "white_score": 0.4910220994475138
+   "games": 3357,
+   "white_score": 0.49702114983616325
   },
   {
-   "family": "Dutch Defense",
-   "games": 723,
-   "white_score": 0.5034578146611342
+   "family": "Owen Defense",
+   "games": 3290,
+   "white_score": 0.5179331306990882
   },
   {
-   "family": "Petrov's Defense",
-   "games": 719,
-   "white_score": 0.5048678720445062
+   "family": "Bishop's Opening",
+   "games": 2961,
+   "white_score": 0.5619723066531577
   },
   {
-   "family": "Queen's Gambit",
-   "games": 718,
-   "white_score": 0.47075208913649025
+   "family": "Hungarian Opening",
+   "games": 2755,
+   "white_score": 0.5243194192377495
+  },
+  {
+   "family": "Modern Defense",
+   "games": 2560,
+   "white_score": 0.5587890625
   },
   {
    "family": "Queen's Gambit Declined",
-   "games": 718,
-   "white_score": 0.49651810584958217
-  },
-  {
-   "family": "Slav Defense",
-   "games": 711,
-   "white_score": 0.5710267229254571
+   "games": 2302,
+   "white_score": 0.5390964378801043
   }
  ],
  "first_moves": [
   {
    "move": "e4",
-   "games": 11393,
-   "white_score": 0.5064952163609234
+   "games": 72488,
+   "white_score": 0.5246178677850127
   },
   {
    "move": "d4",
-   "games": 6488,
-   "white_score": 0.5090937114673243
-  },
-  {
-   "move": "c4",
-   "games": 744,
-   "white_score": 0.5147849462365591
+   "games": 29067,
+   "white_score": 0.5574362679327072
   },
   {
    "move": "e3",
-   "games": 690,
-   "white_score": 0.5028985507246376
+   "games": 4409,
+   "white_score": 0.4403492855522794
+  },
+  {
+   "move": "c4",
+   "games": 3861,
+   "white_score": 0.5382025382025382
   },
   {
    "move": "Nf3",
-   "games": 685,
-   "white_score": 0.49343065693430654
+   "games": 3079,
+   "white_score": 0.5482299447872686
+  },
+  {
+   "move": "g3",
+   "games": 2795,
+   "white_score": 0.5200357781753131
+  },
+  {
+   "move": "b3",
+   "games": 1359,
+   "white_score": 0.5128771155261221
+  },
+  {
+   "move": "f4",
+   "games": 1200,
+   "white_score": 0.5116666666666667
+  },
+  {
+   "move": "d3",
+   "games": 865,
+   "white_score": 0.4526011560693642
+  },
+  {
+   "move": "c3",
+   "games": 612,
+   "white_score": 0.5392156862745098
   }
  ],
  "length_histogram": [
   {
    "plies_from": 0,
-   "games": 120
+   "games": 2080
   },
   {
    "plies_from": 10,
-   "games": 1316
+   "games": 3624
   },
   {
    "plies_from": 20,
-   "games": 2308
+   "games": 6528
   },
   {
    "plies_from": 30,
-   "games": 2068
+   "games": 10917
   },
   {
    "plies_from": 40,
-   "games": 1836
+   "games": 14866
   },
   {
    "plies_from": 50,
-   "games": 1668
+   "games": 17204
   },
   {
    "plies_from": 60,
-   "games": 1537
+   "games": 16064
   },
   {
    "plies_from": 70,
-   "games": 1340
+   "games": 13044
   },
   {
    "plies_from": 80,
-   "games": 1287
+   "games": 10008
   },
   {
    "plies_from": 90,
-   "games": 1219
+   "games": 7824
   },
   {
    "plies_from": 100,
-   "games": 1226
+   "games": 5937
   },
   {
    "plies_from": 110,
-   "games": 1160
+   "games": 4547
   },
   {
    "plies_from": 120,
-   "games": 1030
+   "games": 3199
   },
   {
    "plies_from": 130,
-   "games": 974
+   "games": 2149
   },
   {
    "plies_from": 140,
-   "games": 831
+   "games": 1332
   },
   {
    "plies_from": 150,
-   "games": 80
+   "games": 828
+  },
+  {
+   "plies_from": 160,
+   "games": 471
+  },
+  {
+   "plies_from": 170,
+   "games": 278
+  },
+  {
+   "plies_from": 180,
+   "games": 157
+  },
+  {
+   "plies_from": 190,
+   "games": 89
+  },
+  {
+   "plies_from": 200,
+   "games": 59
+  },
+  {
+   "plies_from": 210,
+   "games": 46
+  },
+  {
+   "plies_from": 220,
+   "games": 32
+  },
+  {
+   "plies_from": 230,
+   "games": 25
+  },
+  {
+   "plies_from": 240,
+   "games": 8
+  },
+  {
+   "plies_from": 250,
+   "games": 8
+  },
+  {
+   "plies_from": 260,
+   "games": 3
+  },
+  {
+   "plies_from": 270,
+   "games": 1
+  },
+  {
+   "plies_from": 290,
+   "games": 2
+  },
+  {
+   "plies_from": 300,
+   "games": 2
   }
  ],
  "mates_by_piece": {
-  "queen": 2617,
-  "rook": 1089,
-  "pawn": 183,
-  "knight": 258,
-  "bishop": 378,
-  "king": 10
+  "queen": 21638,
+  "rook": 9058,
+  "pawn": 1348,
+  "knight": 1166,
+  "bishop": 1258,
+  "king": 8
  },
  "castles": {
-  "white O-O-O": 202,
-  "black O-O": 364,
-  "white O-O": 606,
-  "black O-O-O": 195
+  "white O-O-O": 14587,
+  "black O-O": 71626,
+  "white O-O": 78313,
+  "black O-O-O": 15169
  },
  "squares": {
-  "e4": 38069,
-  "e6": 26373,
-  "e7": 28374,
-  "b8": 13865,
-  "d2": 33602,
-  "d5": 32691,
-  "a3": 25674,
-  "c3": 29887,
-  "e8": 16052,
-  "g4": 27477,
-  "c6": 33106,
-  "c2": 15490,
-  "f4": 25350,
-  "d1": 18479,
-  "a6": 27446,
-  "h8": 8910,
-  "g3": 19580,
-  "g6": 21300,
-  "g1": 15836,
-  "c8": 14650,
-  "g8": 15604,
-  "h6": 26996,
-  "a4": 21143,
-  "d4": 36126,
-  "d8": 18409,
-  "c7": 16175,
-  "h7": 13439,
-  "h1": 9099,
-  "f2": 20965,
-  "f1": 18525,
-  "d6": 25061,
-  "f8": 17753,
-  "b3": 18393,
-  "a8": 7760,
-  "b2": 13747,
-  "f6": 33673,
-  "a2": 12246,
-  "b6": 17990,
-  "a5": 20898,
-  "e1": 16340,
-  "h2": 13746,
-  "g2": 15936,
-  "h5": 22155,
-  "e3": 21999,
-  "f5": 25033,
-  "e5": 35252,
-  "d7": 33590,
-  "a7": 12127,
-  "c5": 27220,
-  "b1": 13212,
-  "e2": 28915,
-  "f7": 22417,
-  "b7": 14330,
-  "b4": 26716,
-  "b5": 29216,
-  "c1": 14994,
-  "c4": 31190,
-  "h3": 24960,
-  "g5": 28524,
-  "f3": 34377,
-  "h4": 21388,
-  "d3": 22945,
-  "a1": 7781,
-  "g7": 16312
+  "e4": 290644,
+  "e6": 187257,
+  "a3": 87166,
+  "c3": 237087,
+  "e8": 90698,
+  "d5": 305533,
+  "d2": 146732,
+  "e7": 177280,
+  "b8": 51382,
+  "g4": 164824,
+  "g6": 133445,
+  "c6": 245004,
+  "h8": 38708,
+  "g3": 124141,
+  "f4": 176039,
+  "g1": 119045,
+  "d1": 90817,
+  "g8": 116024,
+  "a6": 94731,
+  "c2": 76992,
+  "c8": 81237,
+  "d4": 302857,
+  "h6": 108473,
+  "d8": 92787,
+  "d6": 179513,
+  "h1": 37846,
+  "h7": 46096,
+  "f2": 77711,
+  "f1": 66000,
+  "c7": 79256,
+  "f8": 70570,
+  "a4": 91860,
+  "f6": 282609,
+  "b2": 66680,
+  "b3": 108797,
+  "a8": 31819,
+  "a2": 35719,
+  "b6": 111499,
+  "h5": 106766,
+  "e3": 162224,
+  "f5": 167372,
+  "h2": 45390,
+  "a5": 92462,
+  "e1": 95326,
+  "g2": 76064,
+  "d7": 156765,
+  "e5": 304972,
+  "c5": 189457,
+  "a7": 35659,
+  "b1": 50262,
+  "b7": 76472,
+  "e2": 150003,
+  "f7": 85169,
+  "c1": 76275,
+  "b5": 153845,
+  "b4": 143409,
+  "g5": 177413,
+  "f3": 285224,
+  "h4": 104758,
+  "d3": 170184,
+  "g7": 87487,
+  "c4": 203088,
+  "h3": 103430,
+  "a1": 30833
  },
  "pieces_moved": {
-  "queen": 115907,
-  "rook": 210526,
-  "pawn": 337161,
-  "knight": 199818,
-  "bishop": 192716,
-  "king": 340760
+  "queen": 1009780,
+  "rook": 1132183,
+  "pawn": 2295819,
+  "knight": 1398799,
+  "bishop": 1235178,
+  "king": 1083428
  },
  "top_moves": [
   {
-   "san": "e4",
-   "count": 15589
-  },
-  {
-   "san": "d4",
-   "count": 13472
-  },
-  {
-   "san": "e5",
-   "count": 12719
-  },
-  {
-   "san": "Ke2",
-   "count": 11964
-  },
-  {
-   "san": "d5",
-   "count": 11330
+   "san": "O-O",
+   "count": 149890
   },
   {
    "san": "Nf3",
-   "count": 11215
+   "count": 115551
   },
   {
-   "san": "Ke7",
-   "count": 11160
+   "san": "e4",
+   "count": 113460
   },
   {
-   "san": "c4",
-   "count": 11029
+   "san": "d4",
+   "count": 105707
+  },
+  {
+   "san": "e5",
+   "count": 104556
   },
   {
    "san": "Nf6",
-   "count": 10833
+   "count": 103504
   },
   {
-   "san": "Kd2",
-   "count": 10060
-  },
-  {
-   "san": "Kd7",
-   "count": 9627
-  },
-  {
-   "san": "c5",
-   "count": 9467
+   "san": "d5",
+   "count": 97093
   },
   {
    "san": "Nc6",
-   "count": 9211
+   "count": 89872
   },
   {
-   "san": "Kd1",
-   "count": 8897
+   "san": "Nc3",
+   "count": 89200
   },
   {
-   "san": "Kd8",
-   "count": 8844
+   "san": "c5",
+   "count": 67715
   },
   {
-   "san": "a5",
-   "count": 8754
+   "san": "e6",
+   "count": 64859
   },
   {
-   "san": "a4",
-   "count": 8698
+   "san": "c4",
+   "count": 63716
   },
   {
-   "san": "Kf7",
-   "count": 8559
+   "san": "d6",
+   "count": 55422
   },
   {
-   "san": "h5",
-   "count": 8531
+   "san": "f4",
+   "count": 52730
   },
   {
-   "san": "h4",
-   "count": 8388
+   "san": "b5",
+   "count": 51078
+  },
+  {
+   "san": "h3",
+   "count": 50675
+  },
+  {
+   "san": "h6",
+   "count": 49161
+  },
+  {
+   "san": "c3",
+   "count": 48815
+  },
+  {
+   "san": "b4",
+   "count": 48585
+  },
+  {
+   "san": "c6",
+   "count": 48151
   }
  ],
- "capture_share": 0.258628465560589,
+ "capture_share": 0.23226910676603738,
  "by_hour": {
-  "18": 1583,
-  "14": 1245,
-  "13": 1191,
-  "12": 1063,
-  "6": 554,
-  "17": 1530,
-  "9": 815,
-  "16": 1481,
-  "23": 183,
-  "5": 485,
-  "10": 877,
-  "11": 1051,
-  "7": 636,
-  "3": 299,
-  "1": 122,
-  "19": 1550,
-  "15": 1346,
-  "20": 1206,
-  "4": 393,
-  "22": 486,
-  "2": 200,
-  "8": 800,
-  "21": 856,
-  "0": 48
+  "12": 5279,
+  "13": 5805,
+  "14": 6232,
+  "18": 8151,
+  "23": 4935,
+  "6": 2732,
+  "9": 3688,
+  "16": 7135,
+  "17": 7717,
+  "5": 2812,
+  "10": 4300,
+  "1": 3514,
+  "3": 2716,
+  "7": 2830,
+  "11": 4883,
+  "15": 6465,
+  "19": 8022,
+  "20": 7770,
+  "2": 3058,
+  "4": 2602,
+  "22": 6217,
+  "0": 4113,
+  "8": 3326,
+  "21": 7030
  },
  "first_moves_all": {
-  "e4": 11393,
-  "Nf3": 685,
-  "d4": 6488,
-  "e3": 690,
-  "c4": 744
+  "e4": 72488,
+  "c3": 612,
+  "a3": 101,
+  "Nf3": 3079,
+  "g3": 2795,
+  "f4": 1200,
+  "g4": 184,
+  "d4": 29067,
+  "a4": 48,
+  "b3": 1359,
+  "e3": 4409,
+  "b4": 425,
+  "c4": 3861,
+  "Nc3": 427,
+  "d3": 865,
+  "f3": 145,
+  "h4": 196,
+  "Nh3": 17,
+  "h3": 50,
+  "Na3": 4
  },
  "openings_all": {
-  "Queen's Gambit Accepted": 673,
-  "Sicilian Defense": 2152,
-  "Queen's Pawn Game": 699,
-  "Queen's Gambit Declined": 718,
-  "Scotch Game": 696,
-  "Owen Defense": 688,
-  "Pirc Defense": 690,
-  "Italian Game": 1433,
-  "Scandinavian Defense": 734,
-  "Queen's Gambit": 718,
-  "English Opening": 744,
-  "French Defense": 1394,
-  "King's Indian Defense": 757,
-  "Caro-Kann Defense": 724,
-  "Horwitz Defense": 733,
-  "Zukertort Opening": 685,
-  "Indian Defense": 756,
-  "Dutch Defense": 723,
-  "Van't Kruijs Opening": 690,
-  "Slav Defense": 711,
-  "Ruy Lopez": 1472,
-  "King's Pawn Game": 691,
-  "Petrov's Defense": 719
+  "Queen's Pawn Game": 6489,
+  "Englund Gambit Complex": 263,
+  "Sicilian Defense": 11685,
+  "Nimzo-Larsen Attack": 1343,
+  "Queen's Gambit Accepted": 1494,
+  "King's Gambit Declined, Queen's Knight Defense": 366,
+  "Slav Defense #2": 254,
+  "Slav Defense #3": 134,
+  "Bird Opening": 1157,
+  "Queen's Pawn Game #3": 412,
+  "King's Gambit Accepted, King's Knight Gambit": 250,
+  "Nimzo-Indian Defense": 399,
+  "Paleface Attack": 34,
+  "Danish Gambit Accepted, Chigorin Defense": 18,
+  "Kadas Opening": 195,
+  "King's Gambit Accepted, Cunningham Defense": 113,
+  "London System": 15,
+  "Barnes Opening": 17,
+  "Carr Defense": 54,
+  "King's Gambit Accepted, Becker Defense": 42,
+  "King's Gambit, Falkbeer Countergambit, Blackburne Attack": 20,
+  "King's Gambit Accepted, Cunningham Defense, McCormick Defense": 6,
+  "Four Knights Game": 1448,
+  "Bishop's Opening": 2961,
+  "Queen's Gambit Declined": 2302,
+  "Philidor Defense": 1515,
+  "Hungarian Opening": 2755,
+  "Indian Game": 1400,
+  "Philidor Defense #2": 1225,
+  "Philidor Defense #4": 177,
+  "Three Knights Opening #2": 88,
+  "Torre Attack #2": 70,
+  "Latvian Gambit Accepted": 109,
+  "King's Gambit Accepted, Bishop's Gambit, Bogoljubov Variation": 12,
+  "Budapest Defense": 115,
+  "King's Gambit Accepted, Bishop's Gambit": 51,
+  "Ponziani Opening": 366,
+  "Blumenfeld Countergambit #2": 38,
+  "Reti Opening #2": 78,
+  "King's Gambit Accepted, Orsini Gambit": 1,
+  "Englund Gambit Declined, Reversed Brooklyn": 1,
+  "Modern Defense": 2560,
+  "King's Gambit": 397,
+  "Scotch Game": 2027,
+  "Pirc Defense #5": 283,
+  "Center Game #2": 321,
+  "Robatsch (Modern) Defense": 443,
+  "Mikenas Defense": 246,
+  "French Defense #2": 652,
+  "Queen's Pawn": 902,
+  "St. George Defense": 326,
+  "Blackmar-Diemer Gambit": 367,
+  "Ruy Lopez Defense, Halloween Attack": 1,
+  "Franco-Benoni Defense": 135,
+  "Polish Opening": 424,
+  "Neo-Gruenfeld Defense": 21,
+  "Trompowsky Attack": 130,
+  "King's Pawn Opening": 115,
+  "Old Indian": 19,
+  "Yusupov-Rubinstein System": 80,
+  "King's Gambit Declined, Classical Variation": 62,
+  "Caro-Kann Defense #2": 49,
+  "Lemming Defense": 9,
+  "Alekhine Defense #3": 13,
+  "Amazon Attack": 22,
+  "King's Gambit, Falkbeer Countergambit, Charousek Gambit": 9,
+  "Blackmar-Diemer Gambit Declined, Lamb Defense": 12,
+  "Owen Defense": 3290,
+  "Italian Game": 3923,
+  "Scandinavian Defense": 5207,
+  "Rat Defense": 747,
+  "Nimzowitsch Defense": 1539,
+  "Old Indian Defense": 305,
+  "King's Gambit Accepted, MacLeod Defense": 366,
+  "Gruenfeld Defense": 216,
+  "Pirc Defense": 374,
+  "King's Gambit Accepted, Schallopp Defense": 105,
+  "Nimzo-Indian Defense #2": 111,
+  "Queen's Pawn Opening": 93,
+  "Reti Opening": 163,
+  "Danish Gambit": 335,
+  "King's Knight Opening": 796,
+  "Latvian Gambit": 91,
+  "King's Gambit Accepted": 107,
+  "Sicilian Defense #2": 118,
+  "Ware Opening": 48,
+  "Lasker Simul Special": 3,
+  "King's Indian Attack": 318,
+  "Guatemala Defense": 22,
+  "Nimzowitsch-Larsen Attack": 21,
+  "King's Gambit Accepted, Polerio Gambit": 14,
+  "Danish Gambit Accepted": 84,
+  "King's Gambit, Falkbeer Countergambit, Staunton Line": 50,
+  "English Opening": 3942,
+  "Alekhine Defense": 1038,
+  "Van Geet Opening": 285,
+  "Englund Gambit": 321,
+  "Semi-Slav Defense": 717,
+  "Three Knights Opening": 588,
+  "Vienna Game": 1106,
+  "Queen's Pawn Game #2": 1526,
+  "Elephant Gambit": 346,
+  "Russian Game": 1016,
+  "King's Gambit Declined, Keene Defense": 24,
+  "Queen's Gambit": 148,
+  "King's Gambit Declined": 83,
+  "Hippopotamus Defense #2": 10,
+  "Grob Opening": 181,
+  "Kangaroo Defense": 40,
+  "Anderssen Opening": 73,
+  "King's Gambit Declined, Mafia Defense": 13,
+  "Queen's Indian Defense": 69,
+  "Mexican Defense": 30,
+  "Blackmar-Diemer Gambit Declined, O'Kelly Defense": 13,
+  "Czech Defense": 18,
+  "Global Opening": 8,
+  "French Defense": 7508,
+  "Caro-Kann Defense": 3357,
+  "Horwitz Defense": 1953,
+  "Queen's Gambit Refused": 1422,
+  "Philidor Defense #3": 1708,
+  "Mieses Opening": 692,
+  "Englund Gambit Declined, Reversed French": 276,
+  "Catalan Opening": 61,
+  "King's Indian Defense": 509,
+  "Borg Defense": 46,
+  "Tarrasch Defense": 104,
+  "Ware Defense": 62,
+  "King's Gambit, Falkbeer Countergambit Accepted": 38,
+  "Danish Gambit Accepted, Classical Defense": 44,
+  "Bogo-Indian Defense": 37,
+  "Alekhine Defense #2": 70,
+  "Van't Kruijs Opening": 3995,
+  "English Defense": 71,
+  "Zukertort Opening": 1708,
+  "Nimzowitsch Defense, Declined Variation": 140,
+  "Barnes Defense": 78,
+  "Dutch Defense": 739,
+  "King's Gambit Accepted, Modern Defense": 50,
+  "King's Gambit Accepted, Fischer Defense": 221,
+  "Goldsmith Defense": 88,
+  "Semi-Bononi": 36,
+  "Englund Gambit Complex Declined": 112,
+  "Petrov": 83,
+  "Gunderam Defense": 65,
+  "Vienna Game #2": 15,
+  "King's Gambit, Falkbeer Countergambit, Nimzowitsch-Marshall Countergambit": 6,
+  "Old Benoni Defense": 577,
+  "Giuoco Piano": 325,
+  "Ruy Lopez": 3458,
+  "King's Pawn Game": 5274,
+  "Center Game": 663,
+  "English Defense #2": 1207,
+  "Slav Defense": 873,
+  "Benoni Defense": 594,
+  "Gedult's Opening": 136,
+  "Pirc Defense #4": 951,
+  "Canard Opening": 84,
+  "Center Game Accepted": 23,
+  "Saragossa Opening": 590,
+  "Old Benoni Defense #2": 84,
+  "King's Gambit Accepted, Stamma Gambit": 125,
+  "Polish Defense": 154,
+  "Petrov's Defense #2": 136,
+  "Colle System": 218,
+  "Queen's Indian Accelerated": 28,
+  "King's Gambit Accepted, Bishop's Gambit, Maurian Defense": 24,
+  "Pirc Defense #2": 47,
+  "Portuguese Opening": 71,
+  "Danish Gambit Accepted, Copenhagen Defense": 33,
+  "Richter-Veresov Attack": 30,
+  "Petrov's Defense": 175,
+  "King's Gambit Accepted, Rosentreter Gambit": 18,
+  "Englund Gambit Declined, Reversed Alekhine": 51,
+  "King's Gambit Accepted, Bishop's Gambit, Bogoljubov Defense": 6,
+  "Danish Gambit Declined, Sorensen Defense": 36,
+  "Slav Indian": 24,
+  "Colle System #2": 111,
+  "Blackmar-Diemer Gambit #2": 10,
+  "Clemenz Opening": 43,
+  "King's Gambit, Falkbeer Countergambit, Modern Transfer": 9,
+  "Pirc Defense #3": 36,
+  "King's Gambit Accepted, Traditional Variation": 13,
+  "Torre Attack": 51,
+  "Australian Defense": 8,
+  "King's Gambit Accepted, Gianutio Countergambit": 7,
+  "East Indian Defense": 61,
+  "Latvian Gambit Accepted, Foltys-Leonhardt Variation": 1,
+  "Rubinstein Opening": 11,
+  "Semi-Slav Defense Accepted": 4,
+  "King's Gambit Accepted, Blachly Gambit": 20,
+  "Amar Opening": 17,
+  "King's Gambit Accepted, Hanstein Gambit": 13,
+  "Blackmar-Diemer Gambit Declined, Weinsbach Declination": 9,
+  "King's Gambit Accepted, Allgaier Gambit": 2,
+  "Scotch Game #3": 16,
+  "Benko Gambit": 19,
+  "King's Gambit Accepted, Bishop's Gambit, Gianutio Gambit": 2,
+  "King's Gambit Accepted, Kieseritzky Gambit, Kolisch Defense": 8,
+  "Duras Gambit": 79,
+  "King's Gambit Accepted, Abbazia Defense": 15,
+  "Crab Opening": 1,
+  "Danish Gambit Accepted, Schlechter Defense": 25,
+  "King's Pawn": 36,
+  "King's Gambit Declined, Classical Variation #2": 22,
+  "Pterodactyl Defense": 15,
+  "Lion Defense": 20,
+  "King's Gambit Accepted, Lolli Gambit": 2,
+  "King's Gambit Declined, Norwalde Variation": 11,
+  "King's Gambit Accepted, Kieseritzky Gambit, Cotter Gambit": 1,
+  "King's Gambit Accepted, Rosentreter Gambit, Bird Gambit": 1,
+  "Petrov's Defense #5": 7,
+  "Wade Defense": 9,
+  "Sodium Attack": 4,
+  "Englund Gambit Declined, Reversed Mokele Mbembe": 7,
+  "Latvian Gambit Accepted, Main Line": 4,
+  "King's Gambit Accepted, Ghulam-Kassim Gambit": 1,
+  "Petrov's Defense #4": 9,
+  "Robatsch Defense": 7,
+  "King's Gambit Accepted, Bishop's Gambit, Cozio Defense": 2,
+  "Irish Gambit": 1,
+  "Englund Gambit Declined, Reversed Krebs": 7,
+  "Montevideo Defense": 9,
+  "King's Gambit Accepted, Salvio Gambit": 6,
+  "Creepy Crawly Formation": 8,
+  "System": 12,
+  "King's Gambit Declined, Miles Defense": 2,
+  "King's Gambit Declined, Petrov's Defense": 11,
+  "Latvian Gambit Accepted, Leonhardt Variation": 2,
+  "King's Gambit Accepted, Mayet Gambit": 2,
+  "King's Gambit Accepted, Bishop's Gambit, Lopez Defense": 1,
+  "Benko Gambit Accepted, Fully Accepted Variation": 1,
+  "King's Gambit Accepted, Breyer Gambit": 1,
+  "Latvian Gambit Accepted, Bronstein Attack": 5,
+  "King's Gambit Accepted, Kieseritzky Gambit, Long Whip": 2,
+  "King's Gambit Accepted, Bishop's Gambit, Anderssen Defense": 3,
+  "King's Gambit Accepted, Rosentreter-Testa Gambit": 1,
+  "Neo-Gruenfeld Defense, with 5.Nf3": 1,
+  "Petrov's Defense #3": 1,
+  "Vulture Defense": 3,
+  "King's Gambit, Falkbeer Countergambit, Pickler Gambit": 1,
+  "King's Gambit Accepted, Kieseritzky Gambit, Anderssen Defense": 1,
+  "King's Gambit Accepted, Fischer Defense, Spanish Variation": 3,
+  "King's Gambit Accepted, Dodo Variation": 2,
+  "King's Gambit, Falkbeer Countergambit, Anderssen Attack": 2,
+  "Blackmar-Diemer Gambit Declined, Langeheinecke Defense": 2,
+  "Scotch Gambit": 5,
+  "King's Indian, Fianchetto, Classical Variation, 8.e4": 1,
+  "King's Gambit Accepted, Bishop's Gambit, Bledow Countergambit": 3,
+  "King's Gambit, Falkbeer Countergambit, Hinrichsen Gambit": 2,
+  "King's Gambit Accepted, Bonsch-Osmolovsky Variation": 4,
+  "Blackmar-Diemer, Lemberger Countergambit": 3,
+  "King's Gambit Accepted, Kieseritzky Gambit, Rosenthal Defense": 2,
+  "English Orangutan": 2,
+  "King's Gambit Accepted, Greco Gambit": 1,
+  "Benko Gambit Accepted, Dlugy Variation": 1,
+  "King's Gambit Accepted, Mason-Keres Gambit": 3,
+  "Four Knights": 2,
+  "Blackmar-Diemer Gambit Declined, Elbert Countergambit": 1,
+  "Bronstein Gambit": 1,
+  "King's Gambit Accepted, Kieseritzky Gambit, Brentano Defense": 1,
+  "King's Gambit Accepted, Cunningham Defense, Bertin Gambit": 4,
+  "Richter-Veresov Attack #2": 1,
+  "King's Gambit Accepted, Muzio Gambit, Wild Muzio Gambit": 1,
+  "Latvian Gambit Accepted, Bilguer Variation": 3,
+  "Tayler Opening": 1,
+  "King's Gambit Accepted, Carrera Gambit": 1,
+  "Englund Gambit Complex Declined, Diemer Counterattack": 1,
+  "Valencia Opening": 2
  },
  "speeds_all": {
-  "Blitz": 8099,
-  "Classical": 1962,
-  "Rapid": 5950,
-  "Bullet": 3989
+  "Blitz": 46284,
+  "Rapid": 39080,
+  "Classical": 2716,
+  "Bullet": 32986,
+  "Correspondence": 266
  },
- "seconds": 12.3,
- "bytes": 30989147,
- "label": "Made-up sample data: 20,000 games with invented players and random legal moves after a short opening line. These numbers test the code; they say nothing about how people play."
+ "seconds": 11.7,
+ "bytes": 92811021,
+ "label": "Real games: every standard rated game played on lichess.org in January 2013 (Lichess open database, CC0)."
 }

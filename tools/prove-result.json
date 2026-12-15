@@ -15,11 +15,11 @@
   "mates_by_piece": true,
   "squares": true
  },
- "spark_seconds": 12.3,
- "games_per_second": 1626,
- "moves_per_second": 113568,
- "sample_seconds": 234.4,
+ "spark_seconds": 9.1,
+ "games_per_second": 2198,
+ "moves_per_second": 153504,
+ "sample_seconds": 184.7,
  "spark": "3.5.4",
- "python": "3.12.3",
- "cores": 4
+ "python": "3.12.16",
+ "cores": 24
 }

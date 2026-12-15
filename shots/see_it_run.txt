@@ -1,5 +1,8 @@
 made 2,000 sample games with 142,125 moves (1,017 with clock comments, the rest without)
 PASS  the .pgn.zst unpacker gives back the same 3,145,165 bytes
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/15 14:27:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
 PASS  Spark read 2,000 games (made 2,000)
 PASS  Spark counted 142,125 moves (made 142,125)
 PASS  results: all 3 counts equal the python-chess counts
@@ -13,4 +16,4 @@ PASS  destination squares: all 64 counts equal the python-chess counts
 PASS  the 20 most played move tokens are plain SAN, and moves counted by piece add up to all moves
 PASS  the report page script fills all 12 parts of the page from report.json (Node, no browser)
 
-13 of 13 checks passed in 39 s
+13 of 13 checks passed in 27 s

@@ -1,0 +1,10 @@
+python-chess read 121,332 games and 8,155,187 moves in 24.0 s (0 games with parse errors)
+PASS  games: python-chess 121,332, Spark 121,332
+PASS  moves: python-chess 8,155,187, Spark 8,155,187
+PASS  castles: 4 values, 179,695 counted
+PASS  first_moves_all: 20 values, 121,332 counted
+PASS  mates_by_piece: 6 values, 34,476 counted
+PASS  openings_all: 269 values, 121,332 counted
+PASS  results: 3 values, 121,332 counted
+PASS  squares: 64 values, 8,155,187 counted
+PASS  terminations: 2 values, 121,332 counted
