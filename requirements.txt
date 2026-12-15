@@ -1,0 +1,4 @@
+pyspark==3.5.4
+chess==2.0.0
+zstandard==0.26.0
+pytest==9.2.0
