@@ -10,7 +10,7 @@ function bars(items, opts = {}) {
   const w = 900, rowH = 22, left = opts.left || 230, max = Math.max(...items.map((i) => i.value)) || 1;
   let s = `<svg viewBox="0 0 ${w} ${items.length * rowH + 10}" width="100%" role="img" aria-label="${esc(opts.title || "")}">`;
   items.forEach((it, i) => {
-    const y = i * rowH + 5, bw = ((w - left - 140) * it.value) / max;
+    const y = i * rowH + 5, bw = ((w - left - (opts.right || 140)) * it.value) / max;
     s += `<text x="${left - 8}" y="${y + 14}" text-anchor="end">${esc(it.label)}</text>`;
     s += `<rect class="bar-a" x="${left}" y="${y + 3}" width="${bw}" height="${rowH - 7}" rx="2"></rect>`;
     s += `<text x="${left + bw + 6}" y="${y + 14}">${esc(it.text || fmt(it.value))}</text>`;
@@ -30,7 +30,7 @@ function eloChart(rows) {
     s += `<text x="${x + bw / 2}" y="${h - 10}" text-anchor="middle">${r.gap_bucket > 0 ? "+" : ""}${r.gap_bucket}</text>`;
     path += `${i ? "L" : "M"}${x + bw / 2},${y(r.expected)}`;
   });
-  return s + `<path d="${path}" fill="none" stroke="currentColor" stroke-width="2" class="bar-b" style="stroke:var(--b)"></path></svg>`;
+  return s + `<path d="${path}" fill="none" stroke="currentColor" stroke-width="2" style="fill:none;stroke:var(--b)"></path></svg>`;
 }
 
 fetch("report.json").then((r) => r.json()).then((d) => {
@@ -59,7 +59,7 @@ fetch("report.json").then((r) => r.json()).then((d) => {
   $("openings").innerHTML = "<h3>Most played openings</h3>" + table(["Opening", "Games", "White's score"],
     d.openings.map((o) => [o.family, fmt(o.games), o.white_score == null ? "-" : o.white_score.toFixed(3)]));
   $("first").innerHTML = "<h3>First moves</h3>" + bars(d.first_moves.map((m) => ({ label: m.move, value: m.games,
-    text: `${fmt(m.games)} games, white scores ${m.white_score == null ? "-" : m.white_score.toFixed(2)}` })), { left: 80 });
+    text: `${fmt(m.games)} games, white scores ${m.white_score == null ? "-" : m.white_score.toFixed(2)}` })), { left: 80, right: 240 });
 
   $("speeds").innerHTML = "<h3>Speed</h3>" + table(["Speed", "Games", "White's score", "Average half-moves"],
     d.speeds.map((s) => [s.speed, fmt(s.games), s.white_score == null ? "-" : s.white_score.toFixed(3), s.avg_plies.toFixed(1)]));
