@@ -1,0 +1,16 @@
+made 2,000 sample games with 142,125 moves (1,017 with clock comments, the rest without)
+PASS  the .pgn.zst unpacker gives back the same 3,145,165 bytes
+PASS  Spark read 2,000 games (made 2,000)
+PASS  Spark counted 142,125 moves (made 142,125)
+PASS  results: all 3 counts equal the python-chess counts
+PASS  endings: all 3 counts equal the python-chess counts
+PASS  speed classes: all 4 counts equal the python-chess counts
+PASS  opening families: all 23 counts equal the python-chess counts
+PASS  first moves: all 5 counts equal the python-chess counts
+PASS  castling by side and kind: all 4 counts equal the python-chess counts
+PASS  mates by the piece that moved: all 6 counts equal the python-chess counts
+PASS  destination squares: all 64 counts equal the python-chess counts
+PASS  the 20 most played move tokens are plain SAN, and moves counted by piece add up to all moves
+PASS  the report page script fills all 12 parts of the page from report.json (Node, no browser)
+
+13 of 13 checks passed in 39 s
